@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    🔗 <b>Live URL:</b> <a href="https://portfolio-f94kreuqq-bajaniya-Kaif s-projects.vercel.app/">portfolio-f94kreuqq-bajaniya-Kaif s-projects.vercel.app</a>
+    🔗 <b>Live URL:</b> <a href="https://rayan.website">My Portfolio</a>
   </p>
 </div>
 
