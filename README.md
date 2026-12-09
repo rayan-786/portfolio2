@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🧑‍💻 Kaif Shaikh — Developer Portfolio</h1>
+  <h1>🧑‍💻 Rayan Ahmad — Developer Portfolio</h1>
   <p>A modern, responsive, and highly-optimized developer portfolio showcasing engineering projects, UI clones, and interactive web elements.</p>
 
   <p>
@@ -66,7 +66,7 @@ Follow these steps to run the portfolio locally.
 1. **Clone the repository**
 
     ```bash
-    git clone https://github.com/Kaif752/portfolio.git
+    git clone https://github.com/rayan-786/portfolio.git
     cd portfolio
     ```
 
@@ -114,15 +114,13 @@ Follow these steps to run the portfolio locally.
 
 Feel free to reach out for collaborations, project inquiries, or just to say hi!
 
-- **Email:** [Kaif752@gmail.com](mailto:Kaif752@gmail.com)
-- **LinkedIn:** [Kaif Shaikh](https://www.linkedin.com/in/Kaif -bajaniya-26b523378/)
-- **GitHub:** [@Kaif752](https://github.com/Kaif752)
-- **YouTube:** [@Kaif Bajaniya006](https://www.youtube.com/@Kaif Bajaniya006)
-- **LeetCode:** [Kaif752](https://leetcode.com/u/Kaif752/)
+- **Email:** [rayanahmad7800@gmail.com](mailto:rayanahmad7800@gmail.com)
+- **LinkedIn:** [Rayan Ahmad](https://www.linkedin.com/in/rayan-ahmad786)
+- **GitHub:** [@rayan-786](https://github.com/rayan-786)
 
 ---
 
 <div align="center">
   <i>Built with passion, code, and Next.js ✨</i>
 </div>
-"# kaif-dev" 
+"# Rayan-Developer" 
